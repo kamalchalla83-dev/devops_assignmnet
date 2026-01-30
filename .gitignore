@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+
+# Docker
+*.log
+
+# macOS
+.DS_Store
+
+# Helm
+charts/
+*.tgz
+
+# Kubernetes
+*.yaml.bak
+
+# IDE
+.vscode/
+.idea/
+
+# Node (if any)
+node_modules/
+
+# Virtual env
+.venv/
+env/
+
+# k3d / docker-in-docker artifacts
+kubeconfig.yaml

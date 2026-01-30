@@ -1,0 +1,24 @@
+# values.yaml for Nebula Aurora Wiki project
+
+fastapi:
+  image_name: wiki-service:latest
+  imagePullPolicy: IfNotPresent
+  port: 8000
+
+postgres:
+  user: wiki
+  password: wiki
+  db: wiki
+  port: 5432
+
+grafana:
+  adminUser: admin
+  adminPassword: admin
+
+prometheus:
+  scrapeInterval: 5s
+
+ingress:
+  enabled: true
+  className: nginx
+
